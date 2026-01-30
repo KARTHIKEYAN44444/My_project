@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Details Page</title>
+      <link rel="icon" href="img5.png">
+    <link rel="stylesheet" href="float details.css" />
+  </head>
+  <body>
+    <!-- Checkbox to toggle details -->
+    <input type="checkbox" id="toggle" class="toggle-checkbox" checked />
+
+    <!-- Details Box -->
+    <div class="details-box">
+      <h2>Detailed Information</h2>
+       <p>Single-engine floatplane conversion of a classic Cessna 172. Excellent short-field performance, corrosion-protected airframe, recent engine overhaul.</p>
+                <ul>
+                    <li><strong>Year:</strong> 2018</li>
+                    <li><strong>Engine:</strong> Lycoming IO-360 (recent overhaul)</li>
+                    <li><strong>Hours:</strong> 1,250 TT</li>
+                    <li><strong>Avionics:</strong> Garmin G5, GTX345 transponder</li>
+                </ul>
+                <p><strong>Notes:</strong> Includes emergency life raft, freshwater rinse system, and tie-down kit. Inspection logs available on request.</p>
+
+      <!-- Close button works as label to uncheck checkbox -->
+      <label for="toggle" class="close-btn"onclick="history.back()">Close</label>
+    </div>
+  </body>
+</html>

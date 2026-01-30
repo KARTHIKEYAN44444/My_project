@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <header class="header">
+    <h1>CONTACT US</h1>
+  </header>
+
+  <main class="container">
+    <!-- Contact Form -->
+    <section class="form-section">
+      <!-- Change action to your next page -->
+      <form action="response.html" method="get">
+        <label>First name (Required)</label>
+        <input type="text" name="firstName" required>
+
+        <label>Last name (Required)</label>
+        <input type="text" name="lastName" required>
+
+        <label>Email (Required)</label>
+        <input type="email" name="email" required>
+
+        <label>Phone (Required)</label>
+        <input type="tel" name="phone" required>
+
+        <label>Subject (Required)</label>
+        <select name="subject" required>
+          <option value="">-- Select a subject --</option>
+          <option>General Inquiry</option>
+          <option>Support</option>
+          <option>Sales</option>
+        </select>
+
+        <label>Company name</label>
+        <input type="text" name="company">
+
+        <label>Your Message</label>
+        <textarea name="message" rows="5"></textarea>
+        
+        <!-- Submit Button -->
+        <div class="submit">
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="info-section">
+      <h2>Address</h2>
+      <p>India, Tamil Nadu, Chennai</p>
+
+      <h2>Contact</h2>
+      <p>📞 +91 9988776655<br>
+         📧 metalbirds.com</p>
+
+      <h2>Opening Hours</h2>
+      <p>Mon - Fri: 8:00 am – 8:00 pm</p>
+    </section>
+  </main>
+</body>
+</html>
